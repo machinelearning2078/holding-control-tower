@@ -1,0 +1,16 @@
+*.db
+.states
+.web
+*.py[cod]
+assets/external/
+.web/
+__pycache__/
+*.pyc
+.venv/
+reflex.db
+*.log
+.states/
+reflex.lock/
+
+.npm-cache/
+
